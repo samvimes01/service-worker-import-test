@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width" />
+
+    <title>Service worker demo</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Lego Star Wars gallery</h1>
+
+    <div class="actions">
+      <button id="doStuff">Action in main thread</button>
+      <button id="doStuffSw">Action in service worker</button>
+      <span id="result" class="result"></span>
+      <span id="resultSw" class="result"></span>
+    </div>
+
+    <section></section>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
