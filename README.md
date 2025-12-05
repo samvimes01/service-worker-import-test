@@ -14,3 +14,5 @@ Read on [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_AP
 - Static import of service worker
 - Broadcast channel
 - Different scope for service worker and main thread
+
+Unfortunately static import of service worker [doesn't work](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker#browser_compatibility) in Firefox and Safari Webview on iOS

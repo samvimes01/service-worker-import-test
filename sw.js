@@ -1,4 +1,4 @@
-import { ACTION_TYPES, CHANNEL_NAME, doStuff } from "./lib.js";
+importScripts("libsw.js");
 
 const addResourcesToCache = async (resources) => {
   const cache = await caches.open("v1");
